@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: fixed;
+    margin-right: 10%;
+}
+
+.Louie_ball {
+    background-image: url(author.jpg);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    background-repeat: no-repeat;
+    width: 160px;
+    height: 160px;
+    border-radius: 100%;
+}
+
+.head {
+    background-color: rgba(255, 255, 255, 0);
+    width: 22%;
+    height: 100vh;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+
+.lista a {
+    text-decoration: none;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: bold;
+    color: black;
+    justify-items: center;
+    align-items: center;
+    list-style-type: none
+}
+
+.lista {
+    justify-content: center;
+    width: 110px;
+    text-align: center;
+}
+.cabç {
+    text-decoration: none;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 400;
+    color: black;
+    font-size: 21px;}
+.bla {
+    display: block;
+    margin-left: 6%;
+    margin-top: 6%;
+}
+.lista a ol {
+    margin-bottom: 10px;
+}
+.a {
+    margin-right: 2%;
+}
+.underline {
+    text-decoration: underline 1px black;
+}
+
+.lista a ol:hover {
+    text-decoration: underline 2px black;
+}
+.flex {
+    display: flex;
+}
+.news {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.685);
+}
+
+.newsletter {
+   text-align: center;
+}
+
+#inp {
+    width: 224px;
+    height: 52px;
+    padding: 6px 40px 6px 12px;
+    border: 1px solid #ece4d5;
+    display: flex;
+    justify-content: center;
+}
+
+.geral{
+    width: 100%;
+    height: 100vh;
+}
+.sec1 {
+    display: flex;
+    margin-left: 22%;
+    width:78%;
+    height: 35vh;
+    background-color: #ccb78f;
+}
+
+.sec1 h1 {
+    font-size: 40px;
+}
+.sec2{
+    margin-top: 7%;
+    margin-left: 22%;
+    height: 100vh;
+    width: 78%;
+}
+.sec2 div {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    
+}
+.all{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    height:30vh;
+    margin-bottom: 10%;
+}
+.sec2 div>img {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10%;
+}
+.ball {
+    
+    background-color: rgb(228, 228, 228);
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-color: #242423;
+    color: aliceblue;
+    width: 78%;
+    height: 50vh;
+    margin-top: 6vh;
+    margin-left: 22%;
+}
+.teste{
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 21px;}
+.footer h3 {
+    display: flex;
+    font-family: 'poppins';
+    margin-bottom: 3%;
+    
+}
+.Archives{
+    margin-left: 30px;
+    width: 30%;
+}
+.footer div>img {
+    width: 100px;
+    height: 100px;
+}
+.arc {
+    font-family: "Montserrat", Arial, sans-serif;
+
+}
+.arc a {
+    text-decoration: none;
+    color: rgb(192, 192, 192);
+}
+
+.arc a span {
+    padding-left: 100px;
+}
+#a {
+    padding-left: 121px;
+}
+#b{
+    padding-left: 122px;
+}
+#c {
+    padding-left: 149px;
+}
+hr{
+    color: rgb(61, 61, 61);
+}
+.have {
+    margin-left: 2%;
+    width: 30%;
+}
+.have div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.texto {
+    color: rgb(146, 146, 146);;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 14px;
+    width: 70%;
+    z-index: 5;
+}
+.have div>img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+#colums {
+    display: flex;
+    flex-direction: column;
+}
